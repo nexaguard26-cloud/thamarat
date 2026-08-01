@@ -14,6 +14,7 @@ import { PayrollModule } from './modules/payroll/payroll.module';
 import { AssetsModule } from './modules/assets/assets.module';
 import { ReportingModule } from './modules/reporting/reporting.module';
 import { AuditModule } from './audit/audit.module';
+import { OrganizationModule } from './modules/organization/organization.module';
 import { CommonModule } from './common/common.module';
 
 @Module({
@@ -45,6 +46,7 @@ import { CommonModule } from './common/common.module';
     AuthModule,
     UsersModule,
     RolesModule,
+    OrganizationModule,
     GLModule,
     FundAccountingModule,
     BudgetModule,

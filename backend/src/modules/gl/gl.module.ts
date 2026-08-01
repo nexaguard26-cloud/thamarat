@@ -8,6 +8,8 @@ import { GLService } from './gl.service';
 import { GLController } from './gl.controller';
 import { AccountController } from './account.controller';
 import { AccountService } from './account.service';
+import { FinancialReportsService } from './financial-reports.service';
+import { FinancialReportsController } from './financial-reports.controller';
 
 @Module({
   imports: [
@@ -18,8 +20,12 @@ import { AccountService } from './account.service';
       AccountType,
     ]),
   ],
-  controllers: [GLController, AccountController],
-  providers: [GLService, AccountService],
-  exports: [GLService, AccountService],
+  controllers: [
+    GLController,
+    AccountController,
+    FinancialReportsController,
+  ],
+  providers: [GLService, AccountService, FinancialReportsService],
+  exports: [GLService, AccountService, FinancialReportsService],
 })
 export class GLModule {}
